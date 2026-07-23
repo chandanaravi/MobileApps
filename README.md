@@ -1,3 +1,7 @@
+npx turbo dev
+npx turbo dev --filter=web
+npx turbo dev --filter=mobile
+
 # Turborepo starter
 
 This Turborepo starter is maintained by the Turborepo core team.
