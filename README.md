@@ -2,6 +2,19 @@ npx turbo dev
 npx turbo dev --filter=web
 npx turbo dev --filter=mobile
 
+https://github.com/chandanaravi/MobileApps.git
+echo "# MobileApps" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/chandanaravi/MobileApps.git
+git push -u origin main
+
+git remote add origin https://github.com/chandanaravi/MobileApps.git
+git branch -M main
+git push -u origin main
+
 # Turborepo starter
 
 This Turborepo starter is maintained by the Turborepo core team.
